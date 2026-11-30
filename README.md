@@ -20,5 +20,5 @@ High-performance data transformation, parsing, and indexing engine built with Ru
 
 ## 📊 Db structure
 
-[![Structure](https://github.com/MAGVANCHiK/AURA/blob/main/assets/DB%20schema.png)]
-[![Describe](https://github.com/MAGVANCHiK/AURA/blob/main/assets/DB_describe.png)]
+![Structure](https://github.com/MAGVANCHiK/AURA/blob/main/assets/DB%20schema.png)
+![Describe](https://github.com/MAGVANCHiK/AURA/blob/main/assets/DB_describe.png)
