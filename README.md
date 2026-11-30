@@ -17,3 +17,8 @@ High-performance data transformation, parsing, and indexing engine built with Ru
 ## 📦 Project Structure
 
 - `db_formatter_rust/` — Core parsing and ETL CLI tool.
+
+## 📊 Db structure
+
+[![Structure](https://github.com/MAGVANCHiK/AURA/blob/main/assets/DB%20schema.png)]
+[![Describe](https://github.com/MAGVANCHiK/AURA/blob/main/assets/DB_describe.png)]
